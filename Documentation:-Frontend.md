@@ -11,6 +11,7 @@ This page asks for user information regarding creating a new post. Below informa
 
 The user can also link the post with an image. And once the user states all the information, he publishes the post by clicking on the 'Publish' button.
 
+
 ### Edit Post Page
 
 The user can select a specific post from the list of posts and edit it. The initial values of all the fields will appear in the form and the user can update them. Once the update is done, the user needs to publish and the changes will be saved. Below are the fields that can be edited.
