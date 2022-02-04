@@ -20,6 +20,7 @@ The user can select a specific post from the list of posts and edit it. The init
 * Tell your story - The content of the post can be edited.
 * Tags - User can attach more tags or delete existing tags.
 
+
 ### View Posts Page
 
 The list of all posts created by the user is visible on this page. For every post, the user can see the post's title, summary, the date it was created, and the tags associated with that post. The user has the ability to edit or delete a post as well.
