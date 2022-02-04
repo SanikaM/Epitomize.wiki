@@ -13,6 +13,6 @@ The user can also link the post with an image. And once the user states all the 
 
 ### Edit Post Page
 
-
+The user can select a specific post from the list of posts and edit it. The initial values of all the fields will appear in the form and the user can update them. Once the update is done, user needs to publish and the changes will be saved.
 
  
