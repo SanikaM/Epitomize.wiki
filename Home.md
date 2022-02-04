@@ -45,6 +45,6 @@ This project will be a full-stack website for users to publish and view posts of
 3. Sagar Piyush Parikh
 4. Sanika Avinash Mathapati
 
-##Resources
+## Resources
 
 Go starter kit credits - https://github.com/pilinux/gorest
