@@ -13,6 +13,11 @@ The user can also link the post with an image. And once the user states all the 
 
 ### Edit Post Page
 
-The user can select a specific post from the list of posts and edit it. The initial values of all the fields will appear in the form and the user can update them. Once the update is done, user needs to publish and the changes will be saved.
+The user can select a specific post from the list of posts and edit it. The initial values of all the fields will appear in the form and the user can update them. Once the update is done, user needs to publish and the changes will be saved. Below are the fields that can be edited.
+
+* Title - User can edit the title of the post.
+* Summary - Basic summary of the post can be edited.
+* Tell your story - Content of the post can be edited.
+* Tags - User can attach more tags or delete existing tags.
 
  
