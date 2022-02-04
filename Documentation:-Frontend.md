@@ -1,0 +1,18 @@
+# Front-end Features and Usage
+## Posts
+### Create New Post Page
+
+This page asks user information regarding creating a new post. Below information is requested -
+* Title - User needs to specify the title of the post
+* Summary - Basic summary of the post
+* Tell your story - Here the user will specify the actual content of the post
+* Type - The post can be of type blog, story, article, etc.
+* Tags - User can attach the post with tags which can help to categorize the posts and help users search the posts based on the tags.
+
+The user can also link the post with an image. And once the user states all the information, he publish the post by clicking on the 'Publish' button.
+
+### Edit Post Page
+
+
+
+ 
