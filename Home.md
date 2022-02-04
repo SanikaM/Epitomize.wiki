@@ -9,12 +9,12 @@ A platform for communicating ideas and information.
 This project will be a full-stack website for users to publish and view posts of various types like blogs, stories, articles, or portfolios. The goal is to provide the users with a platform for communicating ideas and information.
   
   
-## Tech Stack:
+## Tech Stack
 
  1. Frontend: React
  2. Backend: Go
 
-## How To Run:
+## How To Run
 
 1. Navigate to the epitomize-frontend directory.
 2. Run `npm run build`
@@ -22,7 +22,7 @@ This project will be a full-stack website for users to publish and view posts of
 4. In a browser, go to "localhost:3000" to access the website.
 
    
-## Features:
+## Features
 
 **User:**
 
