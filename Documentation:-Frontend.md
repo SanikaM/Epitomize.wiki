@@ -11,6 +11,10 @@ This page asks for user information regarding creating a new post. Below informa
 
 The user can also link the post with an image. And once the user states all the information, he publishes the post by clicking on the 'Publish' button.
 
+### View single Post Page
+
+For the post, the user can see the post's title, summary, the date it was created, content, and the tags associated with that post.
+
 
 ### Edit Post Page
 
@@ -19,7 +23,6 @@ The user can select a specific post from the list of posts and edit it. The init
 * Title - User can edit the title of the post.
 * Summary - Basic summary of the post can be edited.
 * Tell your story - The content of the post can be edited.
-* Tags - User can attach more tags or delete existing tags.
 
 
 ### View Posts Page
@@ -29,4 +32,10 @@ The list of all posts created by the user is visible on this page. For every pos
 ### Delete a Post 
 
 While viewing all the posts lists, the option to delete a post is available. On clicking the delete icon, the post will be deleted from the database.
+
+## Tags
+
+### View Tags Page
+
+The list of the top ten tags is displayed on the homepage. The top ten tags are the tags that have the most number of posts associated with them.
  
