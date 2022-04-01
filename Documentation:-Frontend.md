@@ -1,4 +1,13 @@
 # Front-end Features and Usage
+## User
+### Login Page
+
+This page is used to login th user in the application. The following information is required from the user - 
+* Email Address - Email of the user
+* Password - Password of the user
+
+The user's email and password are verified on the backend and if the user gets verified then access token is stored in the cookies which is used for authorization for other endpoints.
+
 ## Posts
 ### Create New Post Page
 
