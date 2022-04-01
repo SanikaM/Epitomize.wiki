@@ -2,11 +2,15 @@
 ## User
 ### Login Page
 
-This page is used to login th user in the application. The following information is required from the user - 
+This page is used to log in the user to the application. The following information is required from the user - 
 * Email Address - Email of the user
 * Password - Password of the user
 
-The user's email and password are verified on the backend and if the user gets verified then access token is stored in the cookies which is used for authorization for other endpoints.
+The user's email and password are verified on the backend and if the user gets verified then the access token is stored in the cookies which are used for authorization for other endpoints.
+
+### Follow/UnFollow a User
+
+The list of users is visible to the current user on the sidebar as well as all the users can be seen by clicking see more suggestions. The current user can follow/unfollow any user.
 
 ## Posts
 ### Create New Post Page
@@ -16,7 +20,7 @@ This page asks for user information regarding creating a new post. Below informa
 * Summary - Basic summary of the post
 * Tell your story - Here the user will specify the actual content of the post
 * Type - The post can be of type blog, story, article, etc.
-* Tags - User can attach the post with tags which can help to categorize the posts and help users search the posts based on the tags.
+* Tags - Users can attach the post with tags which can help to categorize the posts and help users search the posts based on the tags.
 
 The user can also link the post with an image. And once the user states all the information, he publishes the post by clicking on the 'Publish' button.
 
