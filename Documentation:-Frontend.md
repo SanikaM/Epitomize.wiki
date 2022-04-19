@@ -50,14 +50,16 @@ While viewing all the posts lists, the option to delete a post is available. On 
 
 The lists of all posts belonging to a specific tag is displayed. This page is displayed when the user clicks on a specific tag which takes the user to the page which displays posts only belonging to that post. 
 
+### Reacts to the Post
+
+The logged in user can like a post, can view the number of likes for that post and also remove the like from the post. The user can see if they have already liked the post. 
+
 ## Tags
 
 ### View Tags Page
 
 The list of the top ten tags is displayed on the homepage. The top ten tags are the tags that have the most number of posts associated with them.
 
-## Reacts to the Post
 
-The logged in user can like a post, can view the number of likes for that post and also remove the like from the post. The user can see if they have already liked the post. 
 
  
