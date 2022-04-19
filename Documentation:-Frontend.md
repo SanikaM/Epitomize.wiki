@@ -33,6 +33,10 @@ This page asks for user information regarding creating a new post. Below informa
 
 The user can also link the post with an image. And once the user states all the information, he publishes the post by clicking on the 'Publish' button.
 
+### Draft Post
+
+while creating a new post, the user can save the post as a draft and publish later. The user can view all the draft posts by clicking on the drafts icon on the header. The user can edit a draft post, publish the draft post and delete the draft post. 
+
 ### View single Post Page
 
 For the post, the user can see the post's title, summary, the date it was created, content, and the tags associated with that post.
