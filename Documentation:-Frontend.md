@@ -8,6 +8,15 @@ This page is used to log in the user to the application. The following informati
 
 The user's email and password are verified on the backend and if the user gets verified then the access token is stored in the cookies which are used for authorization for other endpoints.
 
+### Signup Page
+
+This page is used to create a new user. The following information is required from the user -
+* Email Address - Email of the user
+* Password - Password of the user
+* User name - User name of the user
+* About - About the user
+* Preferred Tags - The tags that user prefers and would like to follow.
+
 ### Follow/UnFollow a User
 
 The list of users is visible to the current user on the sidebar as well as all the users can be seen by clicking see more suggestions. The current user can follow/unfollow any user.
@@ -60,6 +69,15 @@ The logged in user can like a post, can view the number of likes for that post a
 
 The list of the top ten tags is displayed on the homepage. The top ten tags are the tags that have the most number of posts associated with them.
 
+## Profile
+
+### Logged-in user Profile
+
+This page gives the information regarding the logged in user such as - Username, Email id, About, Preferred tags. Here the user can even set and update a profile picture which is displayed on this page.
+
+### Other user Profile
+
+This page gives the information regarding the any other user which the logged in user clicks on in the home page. The information displayed is - Username, Email id, About, Preferred tags. Here the user can also see the profile picture of the other user.
 
 
  
