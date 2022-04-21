@@ -1,8 +1,4 @@
-# Run Frontend Server
-In the project directory, you can run:
-
-    npm start
-
+# Run Backend Server
 Runs the backend server in the development mode.
 Open http://localhost:8081 to view it in your browser or postman.
 
