@@ -79,15 +79,15 @@ The posts appear on a user's dashboard. They can be filtered based on features l
 
 The user can create a draft while creating a post and can later publish it to his feed or delete it.
 
-1. Create a Draft
+1. Create a Draft - The user can create a draft while creating a new post.
 
-2. View a Draft
+2. View a Draft - The user can view a draft and its content.
 
-3. Delete a Draft
+3. Delete a Draft - The user can delete a draft.
 
-4. View all Drafts
+4. View all Drafts - The user can view all the drafts.
 
-5. Publish a Draft
+5. Publish a Draft - The user can convert the draft to a post.
 
 **Tags:**
 
@@ -97,13 +97,13 @@ The user has the option to view posts of a tag and has the option to add recomme
 
 The user gets notified when another user likes their post, follows them or the user that they follow posts a new post.
 
-1. View all Notifications
+1. View all Notifications - The user can view all their notifications.
 
-2. Mark a Notification Read
+2. Mark a Notification Read -  The user can mark a single notification read.
 
-3. Mark all Notifications Read
+3. Mark all Notifications Read - The user can mark all his notifications read.
 
-4. Delete a Notification
+4. Delete a Notification - The user can delete a notification.
 
 ## Resources
 
