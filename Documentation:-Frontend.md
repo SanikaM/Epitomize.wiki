@@ -92,5 +92,8 @@ The type of notifications included are -
 * If someone has liked a post published by the logged in user.
 * If a user who is followed by the logged un user creates a new post, the logged in user is notified.
 
+## Reading Lists
+
+Users can add other users' posts to their own reading list and can see this reading list to read those posts later.
 
  
